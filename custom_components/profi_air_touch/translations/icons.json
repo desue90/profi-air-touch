@@ -9,7 +9,7 @@
                             "low": "mdi:fan-speed-1",
                             "medium": "mdi:fan-speed-2",
                             "high": "mdi:fan-speed-3",
-                            "boost": "mdi:rocket:launch"
+                            "boost": "mdi:rocket-launch"
                         }
                     }
                 }
